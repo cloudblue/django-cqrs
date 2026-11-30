@@ -72,7 +72,7 @@ pytest-randomly = "3.*"
 [tool.poetry.group.docs.dependencies]
 mkdocs = ">=1.4"
 mkdocs-material = ">=9"
-mkdocs-glightbox = "^0.3.1"
+mkdocs-glightbox = "^0.5.3"
 mkdocs-macros-plugin = ">=1.0"
 mkdocstrings = ">=0.19.1"
 mkdocstrings-python = ">=1.11"
