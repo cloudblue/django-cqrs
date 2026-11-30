@@ -2,14 +2,14 @@
 
 [[package]]
 name = "amqp"
-version = "5.4.1"
+version = "5.4.2"
 description = "Low-level AMQP client for Python (fork of amqplib)."
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "amqp-5.4.1-py3-none-any.whl", hash = "sha256:ac2b816a14a380ed10c5ebbf85a334fd68111fa476496867a5ccd2fd09926d5e"},
-    {file = "amqp-5.4.1.tar.gz", hash = "sha256:79a9c0ab70e71745667f127ff80666894a734c26236b6f33149c964b096f0b20"},
+    {file = "amqp-5.4.2-py3-none-any.whl", hash = "sha256:e6e756b15c89c86818b48a4947a424706238afbf67d457428d3269bc4590db9e"},
+    {file = "amqp-5.4.2.tar.gz", hash = "sha256:9362660c4a31150cf18e78cae2ce8aa1e929fc6c6739e69f6dd5dbea9c3edc82"},
 ]
 
 [package.dependencies]
@@ -526,14 +526,14 @@ toml = ["tomli ; python_full_version <= \"3.11.0a6\""]
 
 [[package]]
 name = "django"
-version = "5.2.18"
+version = "5.2.19"
 description = "A high-level Python web framework that encourages rapid development and clean, pragmatic design."
 optional = false
 python-versions = ">=3.10"
 groups = ["main", "test"]
 files = [
-    {file = "django-5.2.18-py3-none-any.whl", hash = "sha256:92ed81d500be6408ecd704d7bd1366c534f30427bffcc63c5fefb129561aec7c"},
-    {file = "django-5.2.18.tar.gz", hash = "sha256:461c5dd06d2ea16bd5ca37d3f46e4def1d6b0fe7588c6f4e2119517bb0af8b2d"},
+    {file = "django-5.2.19-py3-none-any.whl", hash = "sha256:5965d974a5218a2b68a11dd1276434707f23886525c23f0598eccedaf4f4ca00"},
+    {file = "django-5.2.19.tar.gz", hash = "sha256:ad03d8abc51dbff95ebf34b27123cf0c26a3b62db7ba0cd520783686362533d1"},
 ]
 
 [package.dependencies]
@@ -580,14 +580,14 @@ Django = ">=3.2"
 
 [[package]]
 name = "django-mptt"
-version = "0.21.0"
+version = "0.22.0"
 description = "Utilities for implementing Modified Preorder Tree Traversal with your Django Models and working with trees of Model instances."
 optional = false
 python-versions = ">=3.9"
 groups = ["test"]
 files = [
-    {file = "django_mptt-0.21.0-py3-none-any.whl", hash = "sha256:be7ef577f82229a0cf5c29c03cdc041866ab8fafa05c57c8e2b3dada121dcd50"},
-    {file = "django_mptt-0.21.0.tar.gz", hash = "sha256:0796064448aa874f74a8b35e6f516e489199d37892191f917cc0012850b39363"},
+    {file = "django_mptt-0.22.0-py3-none-any.whl", hash = "sha256:2101e98d04230b4eeff8c7d5ed7fc3382a219ac74b5085a450cc1a3335e763d6"},
+    {file = "django_mptt-0.22.0.tar.gz", hash = "sha256:9db42a5d1af9ae732cddf3235d6af0dabf9b8ec9ff89f21147af059d61189a02"},
 ]
 
 [package.dependencies]
@@ -661,14 +661,14 @@ pyflakes = ">=4.0.0,<4.1.0"
 
 [[package]]
 name = "flake8-black"
-version = "0.4.0"
+version = "0.5.0"
 description = "flake8 plugin to call black as a code style validator"
 optional = false
-python-versions = ">=3.9"
+python-versions = ">=3.10"
 groups = ["test"]
 files = [
-    {file = "flake8_black-0.4.0-py3-none-any.whl", hash = "sha256:288762d0c9ea065782d87eeecbcc20c69079d17fe1d0f0445f0eb0b0ffb80c39"},
-    {file = "flake8_black-0.4.0.tar.gz", hash = "sha256:bf226868f695dee48d55ff6d7747e900709bfd6f605b7a378c70e711e3fc26cb"},
+    {file = "flake8_black-0.5.0-py3-none-any.whl", hash = "sha256:28c16f3c5421d1831ce27177926dbaa1d6d460da475afdcd230d409c35495ae7"},
+    {file = "flake8_black-0.5.0.tar.gz", hash = "sha256:7b71a1ae3eff428014d4cee8b9e8ea38f384f60bde89f0dad5882f2f9ed72469"},
 ]
 
 [package.dependencies]
@@ -968,39 +968,39 @@ i18n = ["Babel (>=2.7)"]
 
 [[package]]
 name = "kombu"
-version = "5.6.2"
+version = "5.7.0"
 description = "Messaging library for Python."
 optional = false
-python-versions = ">=3.9"
+python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "kombu-5.6.2-py3-none-any.whl", hash = "sha256:efcfc559da324d41d61ca311b0c64965ea35b4c55cc04ee36e55386145dace93"},
-    {file = "kombu-5.6.2.tar.gz", hash = "sha256:8060497058066c6f5aed7c26d7cd0d3b574990b09de842a8c5aaed0b92cc5a55"},
+    {file = "kombu-5.7.0-py3-none-any.whl", hash = "sha256:dede73bff4c89175be382c4203d2f167cf7017c384396ec75c36a1b5678f1587"},
+    {file = "kombu-5.7.0.tar.gz", hash = "sha256:31e62fdfd2381caa3422f8e02b84a491d9a2180ddda74507b57f4cb1e1c2c2c9"},
 ]
 
 [package.dependencies]
-amqp = ">=5.1.1,<6.0.0"
-packaging = "*"
-tzdata = ">=2025.2"
+amqp = ">=5.4.2"
+tzdata = {version = ">=2026.2", markers = "sys_platform == \"win32\""}
 vine = "5.1.0"
 
 [package.extras]
-azureservicebus = ["azure-servicebus (>=7.10.0)"]
-azurestoragequeues = ["azure-identity (>=1.12.0)", "azure-storage-queue (>=12.6.0)"]
-confluentkafka = ["confluent-kafka (>=2.2.0)"]
+azureservicebus = ["azure-servicebus (==7.15.0)"]
+azurestoragequeues = ["azure-identity (==1.27.0)", "azure-storage-queue (==12.18.0)"]
+confluentkafka = ["confluent-kafka (==2.15.1)"]
 consul = ["python-consul2 (==0.1.5)"]
-gcpubsub = ["google-cloud-monitoring (>=2.16.0)", "google-cloud-pubsub (>=2.18.4)", "grpcio (==1.75.1)", "protobuf (==6.32.1)"]
+gcpubsub = ["google-cloud-monitoring (==2.32.0)", "google-cloud-pubsub (==2.43.0)", "grpcio (==1.85.1)", "protobuf (==7.36.2)"]
 librabbitmq = ["librabbitmq (>=2.0.0) ; python_version < \"3.11\""]
-mongodb = ["pymongo (==4.15.3)"]
-msgpack = ["msgpack (==1.1.2)"]
+mongodb = ["pymongo (==4.18.3)"]
+msgpack = ["msgpack (==1.2.3)"]
+pgmq = ["pgmq (==1.1.4)"]
 pyro = ["pyro4 (==4.82)"]
 qpid = ["qpid-python (==1.36.0.post1)", "qpid-tools (==1.36.0.post1)"]
-redis = ["redis (>=4.5.2,!=4.5.5,!=5.0.2,<6.5)"]
+redis = ["packaging (==26.3)", "redis (>=6.4.0,<9.0.0)"]
 slmq = ["softlayer_messaging (>=1.0.3)"]
-sqlalchemy = ["sqlalchemy (>=1.4.48,<2.1)"]
+sqlalchemy = ["sqlalchemy (>=1.4.54,<2.2)"]
 sqs = ["boto3 (>=1.26.143)", "pycurl (>=7.43.0.5) ; sys_platform != \"win32\" and platform_python_implementation == \"CPython\"", "urllib3 (>=1.26.16)"]
-yaml = ["PyYAML (>=3.10)"]
-zookeeper = ["kazoo (>=2.8.0)"]
+yaml = ["PyYAML (==6.0.3)"]
+zookeeper = ["kazoo (==2.11.0)"]
 
 [[package]]
 name = "markdown"
@@ -1270,15 +1270,18 @@ pyyaml = ">=5.1"
 
 [[package]]
 name = "mkdocs-glightbox"
-version = "0.3.7"
+version = "0.5.3"
 description = "MkDocs plugin supports image lightbox with GLightbox."
 optional = false
-python-versions = "*"
+python-versions = ">=3.8"
 groups = ["docs"]
 files = [
-    {file = "mkdocs-glightbox-0.3.7.tar.gz", hash = "sha256:4e890140a97dd4ad128cb92174384bd0ac33adec3304bbd2b7c48d0847685c4f"},
-    {file = "mkdocs_glightbox-0.3.7-py3-none-any.whl", hash = "sha256:9659631a9829d93d8fb0ce3a20a10261c258605ba4dc87a3b7b5d847b93a276d"},
+    {file = "mkdocs_glightbox-0.5.3-py3-none-any.whl", hash = "sha256:53558d34d1e0c091474a23fcde30f8080679e01d2304bd1ccc449a8c31f775d0"},
+    {file = "mkdocs_glightbox-0.5.3.tar.gz", hash = "sha256:e5af2b6d04494358d34e0c50f493a8fde88da5daac50a86227c2495b616b7a83"},
 ]
+
+[package.dependencies]
+selectolax = ">=0.3.29"
 
 [[package]]
 name = "mkdocs-macros-plugin"
@@ -1411,7 +1414,7 @@ version = "26.3"
 description = "Core utilities for Python packages"
 optional = false
 python-versions = ">=3.9"
-groups = ["main", "docs", "test"]
+groups = ["docs", "test"]
 files = [
     {file = "packaging-26.3-py3-none-any.whl", hash = "sha256:d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c"},
     {file = "packaging-26.3.tar.gz", hash = "sha256:94edc256424af38762eb31306eed28beb9f0efc50a8837492c9d6fd6004aed79"},
@@ -1452,14 +1455,14 @@ re2 = ["google-re2 (>=1.1)"]
 
 [[package]]
 name = "pika"
-version = "1.4.4"
+version = "1.5.0"
 description = "Pika Python AMQP Client Library"
 optional = false
 python-versions = ">=3.7"
 groups = ["main"]
 files = [
-    {file = "pika-1.4.4-py3-none-any.whl", hash = "sha256:48de960c97a93b55db06b8be4c53eb977c9c8a2754c57cdae9097abcbd70ce04"},
-    {file = "pika-1.4.4.tar.gz", hash = "sha256:8cfc8b33a5cb16e733bd60cffca9732c0d1d761ecd80a89f34ed7df2cd38d6d6"},
+    {file = "pika-1.5.0-py3-none-any.whl", hash = "sha256:bc474e3ffbfd8aeafa0ae05709e54b6d4bda13cb4cfeed8a8413df71e0f7f97a"},
+    {file = "pika-1.5.0.tar.gz", hash = "sha256:339afb9b2f55b31e03ebd1d96308e72e1d1d8e0e2c4ccea57d0f3d72fd10f333"},
 ]
 
 [package.extras]
@@ -1851,6 +1854,83 @@ socks = ["PySocks (>=1.5.6,!=1.5.7)"]
 use-chardet-on-py3 = ["chardet (>=3.0.2,<8)"]
 
 [[package]]
+name = "selectolax"
+version = "0.4.1"
+description = "Fast HTML5 parser with CSS selectors."
+optional = false
+python-versions = ">=3.9"
+groups = ["docs"]
+files = [
+    {file = "selectolax-0.4.1-cp310-cp310-macosx_10_9_x86_64.whl", hash = "sha256:e2c39bffad15247afe4cef9fcc752879ad68e7c872be750448aca3b1fa5e5ece"},
+    {file = "selectolax-0.4.1-cp310-cp310-macosx_11_0_arm64.whl", hash = "sha256:ed4e2144b0d4c518480bdbf7dc1f595219c4f91cfcfb48b716a083575d439806"},
+    {file = "selectolax-0.4.1-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:1436837403871249ec6bb7c1b7fc571996e3e49fe9042a0631f15c8255664e07"},
+    {file = "selectolax-0.4.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:d856ddff667ac9fde529228719e142cd4a4cf033d41b7e5da20e216fdcc3f974"},
+    {file = "selectolax-0.4.1-cp310-cp310-musllinux_1_2_aarch64.whl", hash = "sha256:21ca0ddaf259abc7adea24bb8e48852aab8937e12d7343a401a08a5be185f984"},
+    {file = "selectolax-0.4.1-cp310-cp310-musllinux_1_2_x86_64.whl", hash = "sha256:9c5c7a11d5e688ba30eb0df18829eebe77d527324dfd6273a8ea5f32367b439b"},
+    {file = "selectolax-0.4.1-cp310-cp310-win32.whl", hash = "sha256:c366e0618c215029f6dd37717acc092387107fdbaf5c9d1595356e943824778c"},
+    {file = "selectolax-0.4.1-cp310-cp310-win_amd64.whl", hash = "sha256:5387c4673c460516a7e42cd9d3d7a68a7f4738d11f35e1e6e4c5d0c80a7446ea"},
+    {file = "selectolax-0.4.1-cp310-cp310-win_arm64.whl", hash = "sha256:b47474ecd10c6142f5543c6d2cb7449c073dd4930a4761808cf40c173eeca273"},
+    {file = "selectolax-0.4.1-cp311-cp311-macosx_10_9_x86_64.whl", hash = "sha256:7fdb85ee8019ae6507ead4ed6763cf42b0ef9732fa4c1db80756ab6e330b99a9"},
+    {file = "selectolax-0.4.1-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:0d4d9324ba9b3fd814f670fa00721dd1e034f83cce9ae5669abf1d20e6506845"},
+    {file = "selectolax-0.4.1-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:b09c36be9aff672686b180a0c684426a8fa9881fc798bdf428dfd93509c5dce8"},
+    {file = "selectolax-0.4.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:74f3ea7678c79f31c36d1a674ab9c3046aa9a98fadb2c80637b608edbfd1908a"},
+    {file = "selectolax-0.4.1-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:2237dbf51a3d596e2e2a887da74ed25c80a6058fb1e3d17f91f7ed45653a92bf"},
+    {file = "selectolax-0.4.1-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:80e43bd84a5af2c6bb34c489eb172d9f3f7bf757c935f099bcd7b2ce920e66da"},
+    {file = "selectolax-0.4.1-cp311-cp311-win32.whl", hash = "sha256:bca7c37dd8bca2cfb41ba2e63f3bf04823c2d986ee7831ca2e81dbb4d7278f78"},
+    {file = "selectolax-0.4.1-cp311-cp311-win_amd64.whl", hash = "sha256:73f46fc397b309ec472134c8d59b02c90d5bd171acb2c1368b4d75c8a139bb4d"},
+    {file = "selectolax-0.4.1-cp311-cp311-win_arm64.whl", hash = "sha256:13c17c0a4be4cc877ae670096aa7152b1c23a700d44231fc5db4657cc4c3add7"},
+    {file = "selectolax-0.4.1-cp312-cp312-macosx_10_13_x86_64.whl", hash = "sha256:a1dae8dacc0915d23fb81063dd937393f769aff3a9d24e6b499c02a008766f37"},
+    {file = "selectolax-0.4.1-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:dd800f6ef54da4086934db1b4b569acfbbe69d5f4f9959dddbbfaff67b890c23"},
+    {file = "selectolax-0.4.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:4a0ededa5361287a6a8bde2b94d2ac920529079fd643e3e9e27cc927004dd65e"},
+    {file = "selectolax-0.4.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:ac9491a1b29f712695cd3c32f75722775cb7ee70236023df696f462299b590fe"},
+    {file = "selectolax-0.4.1-cp312-cp312-musllinux_1_2_aarch64.whl", hash = "sha256:677bfed36aeea126e28a601aeba5f8dff7a42c808e0a55a2deac7c4599177aba"},
+    {file = "selectolax-0.4.1-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:ff58c34e76010f9ef17b94a7481404ad143d7560142e077c38ea291e982b1ef7"},
+    {file = "selectolax-0.4.1-cp312-cp312-win32.whl", hash = "sha256:1d6786f77eb9fd27cd6acd4009aefa6a6924553b40bc3be7e24201de55a8fc3f"},
+    {file = "selectolax-0.4.1-cp312-cp312-win_amd64.whl", hash = "sha256:b14d8259f819c72ce11454fd6b1466da1a03c9b7bbe0170d577cb0acc1258ea6"},
+    {file = "selectolax-0.4.1-cp312-cp312-win_arm64.whl", hash = "sha256:6a8acdcd6452b66e094d0aa0db1d0aa1a752ddf98a4907fd87253c7ab1314768"},
+    {file = "selectolax-0.4.1-cp313-cp313-macosx_10_13_x86_64.whl", hash = "sha256:97964efa178891820c4ac4921260d47be3a0cfb3d7c6f8090ad7bacd3a546176"},
+    {file = "selectolax-0.4.1-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:67c0c28c50e79bd524dd0ad8050ac669d198608144d6b68b81b087221163caa5"},
+    {file = "selectolax-0.4.1-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:406fa1597ec6e1b0bd30051f114a9497aab28a37d1f1c6693372485df4fa8c03"},
+    {file = "selectolax-0.4.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:068b75e52dfea7f46a8f3ab86d8318e42e06f02274c55558877cbf3bdc93c00e"},
+    {file = "selectolax-0.4.1-cp313-cp313-musllinux_1_2_aarch64.whl", hash = "sha256:57fa60ac22171d03877497d0fe02f3de6b750c99f11c9c1a6dbb8a234b2021ef"},
+    {file = "selectolax-0.4.1-cp313-cp313-musllinux_1_2_x86_64.whl", hash = "sha256:d3e04c450e510a22468aa063227d40a1eac155d78852f215ed3c1b718378eb26"},
+    {file = "selectolax-0.4.1-cp313-cp313-win32.whl", hash = "sha256:0b564904c3b1e4700f3046884a9d4abc3bbe1e05debb2d2871deeb664e9afe35"},
+    {file = "selectolax-0.4.1-cp313-cp313-win_amd64.whl", hash = "sha256:44c4654d8519d1c016e8ef2db75f16b63c2635505da5ab6702043cbb340b484e"},
+    {file = "selectolax-0.4.1-cp313-cp313-win_arm64.whl", hash = "sha256:79d7c150d70168aa817fe91b0e026574e14475122429e3fa4659e77efa28128b"},
+    {file = "selectolax-0.4.1-cp314-cp314-macosx_10_13_x86_64.whl", hash = "sha256:058fbf1fcbe7d91cb865917ee9f76b2ad86668e8ddd071495b1ad30c112a1869"},
+    {file = "selectolax-0.4.1-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:e81cd405ccb59c96f89a2e3c9bf928072cd37024613b7e2f6a0c34fb933f5517"},
+    {file = "selectolax-0.4.1-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:b356ba11a3666499a96ac4e20f1ce847d49501df15b1fdbb79d2387f6608f7d6"},
+    {file = "selectolax-0.4.1-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:c6447adabd584c7c60cf8ce5c6cd30b4b410061d838d94a69e18dab467325618"},
+    {file = "selectolax-0.4.1-cp314-cp314-musllinux_1_2_aarch64.whl", hash = "sha256:6104aea4b2e7407edbbc9a9545698e9f3df3c6a4c47f204a83568b0728366905"},
+    {file = "selectolax-0.4.1-cp314-cp314-musllinux_1_2_x86_64.whl", hash = "sha256:bce67e316c6ab957bd0a46c8df2f14c2a7bcc7752ece3b570724092ec84245ca"},
+    {file = "selectolax-0.4.1-cp314-cp314-win32.whl", hash = "sha256:a6a93d5964a0f9b580d37e8aebf13ca2a37804e9d75d6481b016f9a4770d4a39"},
+    {file = "selectolax-0.4.1-cp314-cp314-win_amd64.whl", hash = "sha256:d702743f9e69d101305d9cf3b2d92aebc0acae806bb0c113dd9ba2c78e80b9cd"},
+    {file = "selectolax-0.4.1-cp314-cp314-win_arm64.whl", hash = "sha256:6edbe6ecee7da69211828425116521b3e62111351c4c3e344e4da257275004f7"},
+    {file = "selectolax-0.4.1-cp314-cp314t-macosx_10_13_x86_64.whl", hash = "sha256:93320c0f1f81ad686f804ebec1024bb22a3ac696b77aa5087809faccfc65f901"},
+    {file = "selectolax-0.4.1-cp314-cp314t-macosx_11_0_arm64.whl", hash = "sha256:2efcc875cc9b7d80ea0becce5a4cdf2f7f552a38de51dc0f80fd59048045d48b"},
+    {file = "selectolax-0.4.1-cp314-cp314t-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:9f4374159c4816767bb5a0c47a2fc3dc65d3f1c53b614876e6e66f8ad5009577"},
+    {file = "selectolax-0.4.1-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:140db53496eb6d15fca187ca85e770bb889d5eb0994c0173f9a56513f31d5a46"},
+    {file = "selectolax-0.4.1-cp314-cp314t-musllinux_1_2_aarch64.whl", hash = "sha256:e52a3eccb0d9da471ea09b4000e4d0a32e5094cfad76d17d2311b48e9b49046a"},
+    {file = "selectolax-0.4.1-cp314-cp314t-musllinux_1_2_x86_64.whl", hash = "sha256:aad323017fc75dd0543b9617ce2c99db49efba787a74904d45e7e036d545c0a1"},
+    {file = "selectolax-0.4.1-cp314-cp314t-win32.whl", hash = "sha256:434b18ae66566c7b376513585c89c05dd77f67feaf5eb0687e96786398da403b"},
+    {file = "selectolax-0.4.1-cp314-cp314t-win_amd64.whl", hash = "sha256:7ee47eccd9f9705f784b872cbaa8328b27878b7fe3e060ca5a27125a9b47034f"},
+    {file = "selectolax-0.4.1-cp314-cp314t-win_arm64.whl", hash = "sha256:2d2e2944b28ccbbaa7cb403fe86702fef616a35421bc5cbd6a618ad3dce3dac2"},
+    {file = "selectolax-0.4.1-cp39-cp39-macosx_10_9_x86_64.whl", hash = "sha256:717cd99ce6337cc623b2bd8cfbea3f3ecce6a40ee80f1104b1bead7056d6408f"},
+    {file = "selectolax-0.4.1-cp39-cp39-macosx_11_0_arm64.whl", hash = "sha256:cd7e5fa804cec79b5b30dd8b6c55538da288b26d4ed896c4c37a21844fa95431"},
+    {file = "selectolax-0.4.1-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:590332c4f782685969886ffec03ea8cd4aaf1aa17975986e36a50deb02a8b223"},
+    {file = "selectolax-0.4.1-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:9d95256ea7a687b23b3ba459d7581f3e86508c5778fea8ae2e1812d6a0a7d7dc"},
+    {file = "selectolax-0.4.1-cp39-cp39-musllinux_1_2_aarch64.whl", hash = "sha256:59fe4c39bedd0b14521910ccc0199478f3b079b5abf0a8531d9269bb52b89bff"},
+    {file = "selectolax-0.4.1-cp39-cp39-musllinux_1_2_x86_64.whl", hash = "sha256:e221a1bdd8326a52cfb7be484eb1317ccd11ccd1ccf24f6709128ac50086b327"},
+    {file = "selectolax-0.4.1-cp39-cp39-win32.whl", hash = "sha256:2b749be78bbc62c829183cb1b3779ee9c12b7e69f91ccbe5c768dc95b13f06fb"},
+    {file = "selectolax-0.4.1-cp39-cp39-win_amd64.whl", hash = "sha256:ed13255505fbd1f10737dfa8164375b57e568fb1225042d9588c5b1f0000bc8e"},
+    {file = "selectolax-0.4.1-cp39-cp39-win_arm64.whl", hash = "sha256:1cc5eb09c3366d7a4110ac18f765ce046ed423240be7b0fd691ea6284e06a114"},
+    {file = "selectolax-0.4.1.tar.gz", hash = "sha256:f0cca2d4cc2e69d8ef9864071efcf4fc97f5afc042f9becee045dff63c09be43"},
+]
+
+[package.extras]
+cython = ["Cython"]
+
+[[package]]
 name = "setuptools"
 version = "84.2.1"
 description = "Most extensible Python build backend with support for C/C++ extension modules"
@@ -2028,11 +2108,11 @@ description = "Provider of IANA time zone data"
 optional = false
 python-versions = ">=2"
 groups = ["main", "test"]
+markers = "sys_platform == \"win32\""
 files = [
     {file = "tzdata-2026.6-py2.py3-none-any.whl", hash = "sha256:0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec"},
     {file = "tzdata-2026.6.tar.gz", hash = "sha256:85d2cd9c09f81f0bb29db27759fc83af4f1e620efb814f8c5bf8b4cc4feece6d"},
 ]
-markers = {test = "sys_platform == \"win32\""}
 
 [[package]]
 name = "ujson"
@@ -2259,4 +2339,4 @@ anyio = ">=3.0.0"
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.10,<4"
-content-hash = "997595c7a9e8ed9bc099e842eb7bfed3c59c8dcfa79e58571c09fb672878fa93"
+content-hash = "593959279dd614a93564e870a575642127ed81a8c0a9739ad4dc20e861e5c96b"
