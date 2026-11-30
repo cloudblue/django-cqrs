@@ -1598,18 +1598,18 @@ testing = ["process-tests", "pytest-xdist", "virtualenv"]
 
 [[package]]
 name = "pytest-deadfixtures"
-version = "2.2.1"
+version = "4.0.0"
 description = "A simple plugin to list unused fixtures in pytest"
 optional = false
-python-versions = "*"
+python-versions = ">=3.10"
 groups = ["test"]
 files = [
-    {file = "pytest-deadfixtures-2.2.1.tar.gz", hash = "sha256:ca15938a4e8330993ccec9c6c847383d88b3cd574729530647dc6b492daa9c1e"},
-    {file = "pytest_deadfixtures-2.2.1-py2.py3-none-any.whl", hash = "sha256:db71533f2d9456227084e00a1231e732973e299ccb7c37ab92e95032ab6c083e"},
+    {file = "pytest_deadfixtures-4.0.0-py3-none-any.whl", hash = "sha256:4d00d80ac5dae8a2c707e915f68c10e0121acc7c2f001844f394e7dc94db533c"},
+    {file = "pytest_deadfixtures-4.0.0.tar.gz", hash = "sha256:0ea8cb729774b91332eecdfd85508d3d5562a4ecc762b668f422c9f7c6d0802d"},
 ]
 
 [package.dependencies]
-pytest = ">=3.0.0"
+pytest = ">=9.0"
 
 [[package]]
 name = "pytest-django"
@@ -2339,4 +2339,4 @@ anyio = ">=3.0.0"
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.10,<4"
-content-hash = "593959279dd614a93564e870a575642127ed81a8c0a9739ad4dc20e861e5c96b"
+content-hash = "8da1a3e5fa97297151567c7261d7a22fbaa1cd35e89410209f2558d39ff923c6"
