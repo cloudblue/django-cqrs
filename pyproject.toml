@@ -67,7 +67,7 @@ pytest-cov = "7.*"
 pytest-deadfixtures = "4.*"
 pytest-django = "4.*"
 pytest-mock = "3.*"
-pytest-randomly = "3.*"
+pytest-randomly = "5.*"
 
 [tool.poetry.group.docs.dependencies]
 mkdocs = ">=1.4"
