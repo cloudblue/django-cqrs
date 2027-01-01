@@ -79,7 +79,7 @@ mkdocstrings-python = ">=1.11"
 # pymdown-extensions 12.2 changed Highlight in a way that mkdocstrings 1.0.6 cannot
 # cope with, and the releases of mkdocstrings that can need Python 3.11, which this
 # project still supports. Drop this once Python 3.10 is.
-pymdown-extensions = "<12.2"
+pymdown-extensions = "<12.4"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
